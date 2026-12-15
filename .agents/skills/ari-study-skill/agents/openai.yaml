@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ari's Study Skill"
+  short_description: "按课程偏好编写教材式讲义，独立生成五级题目与配套解析"
+  default_prompt: "用 $ari-study-skill 整理本课。先确认教材和写作偏好，输出 Markdown 讲义、题目与独立解析。"

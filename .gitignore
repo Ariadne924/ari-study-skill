@@ -179,3 +179,33 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Local study materials and derived text stay private.
+/.cache/
+/.local/
+/materials/
+/courses/
+/output/
+/private/
+.ari/
+.obsidian/
+*.pdf
+*.ppt
+*.pptx
+*.pptm
+*.docx
+*.epub
+*.zip
+*.7z
+*.jsonl
+*.safetensors
+*.pt
+*.onnx
+*.gguf
+*.ckpt
+*.bin
+.env.*
+*.pem
+*.key
+secrets.*
+credentials*.json

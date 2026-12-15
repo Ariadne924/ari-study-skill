@@ -1,0 +1,47 @@
+* { box-sizing: border-box }
+body { margin: 0; width: 177mm; font: 10.6pt/1.76 "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  color: #1a2841; print-color-adjust: exact; -webkit-print-color-adjust: exact }
+section + section { break-before: page }
+.marker { color:#4542ca; border-top: 3px solid #4743d6; padding-top: 8px; letter-spacing: 1.8px;
+  font: 700 9pt Arial; break-after: avoid }
+h1,h2,h3 { break-after: avoid; line-height:1.45; color:#152551 }
+h1 { margin: 9px 0 15px; font-size: 19pt; text-wrap:balance }
+h2 { font-size: 14pt; margin: 17px 0 7px; padding-left: 9px; border-left: 4px solid #504de5 }
+h3 { font-size: 12pt; margin: 14px 0 6px; color: #047565 }
+p, ul, ol { margin: 7px 0; orphans: 2; widows: 2 }
+p:has(+ p > .display), p:has(+ table) { break-after: avoid }
+strong { font-weight: 700; color:#263486 }
+a { color: #3635bb; text-decoration: none }
+.source { display:inline-block; padding: 2px 5px; border-radius: 3px; font: bold 7.7pt/1.25 Arial;
+  color: #1654a3; background: #e3efff; vertical-align: 1px; white-space: nowrap }
+.INSIGHT { color: #6540a3; background: #f0ebff }
+.EXTENSION { color: #a74b0b; background: #fff1da }
+.TEXTBOOK { color: #006c56; background: #d7f6eb }
+ul,ol { padding-left: 1.55em }
+li { margin: 4px 0 }
+li::marker { color:#5245dd; font-weight:700 }
+table { border-collapse:collapse; width:100%; font-size:9.6pt; margin:10px 0; line-height:1.6 }
+table, tr, p:has(.display), .math { break-inside:avoid }
+th,td { text-align:left; padding:6px 8px; border-bottom:1px solid #dfe6f3; overflow-wrap:anywhere }
+th { color:white; background:#243c77 }
+th a {color:white}
+tr:nth-child(even) { background:#f2f6fe }
+.math.inline { display:inline-block; white-space:nowrap; max-width:100% }
+.math.display { display:block; padding:10px 8px; background:#f1f5ff; border-radius:6px }
+mjx-container[jax="SVG"][display="true"] { display:block; text-align:center; margin:0 !important }
+mjx-assistive-mml {display:none !important}
+th mjx-container, th strong { color:white }
+mjx-container { color: #102959 }
+mjx-container svg { overflow:visible }
+.Mindmap li {margin:9px 0}
+.Mindmap ul ul {border-left:1.5px solid #bdc5ff}
+.Mindmap ul ul ul {border-color:#68cbb5}
+.Mindmap ul ul ul ul {border-color:#ffb06a}
+.Advanced_Solutions h2:not(:first-of-type) {break-before:page}
+.Advanced_Exercises p {margin:10px 0}
+.References, .References table {font-size:9.2pt; line-height:1.55}
+.References td, .References th {padding:4px 6px}
+.References td:first-child {min-width:24mm; width:24%}
+.References h2 {margin-top:11px}
+.References table {margin:6px 0}
+pre {white-space:pre-wrap; overflow-wrap:anywhere}
